@@ -1,0 +1,7 @@
+{
+  "name": "North America",
+  "type": "continent",
+  "description": "North America is a continent in the Northern Hemisphere, known for its diverse landscapes ranging from arctic tundra to tropical beaches, and home to iconic landmarks like the Grand Canyon, Niagara Falls, and the Statue of Liberty.",
+  "subLocations": ["usa", "canada", "mexico"],
+  "landmarks": ["grand-canyon", "niagara-falls", "yellowstone-national-park"]
+}

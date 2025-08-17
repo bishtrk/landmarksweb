@@ -1,0 +1,7 @@
+{
+  "name": "France",
+  "type": "country",
+  "description": "France is renowned for its rich history, stunning architecture, and cultural landmarks that attract millions of visitors each year.",
+  "subLocations": ["paris", "lyon", "marseille"],
+  "landmarks": ["versailles-palace", "mont-saint-michel"]
+}

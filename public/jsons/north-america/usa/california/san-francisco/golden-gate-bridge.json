@@ -1,0 +1,15 @@
+{
+  "title": "Golden Gate Bridge",
+  "city": "San Francisco",
+  "state": "California",
+  "country": "United States",
+  "continent": "North America",
+  "type": "man-made",
+  "category": "bridge",
+  "description": "The Golden Gate Bridge is a suspension bridge spanning the Golden Gate, the one-mile-wide strait connecting San Francisco Bay and the Pacific Ocean. It has been declared one of the Wonders of the Modern World by the American Society of Civil Engineers and is one of the most internationally recognized symbols of San Francisco and California.",
+  "image": "/placeholder.svg?height=400&width=800",
+  "coordinates": {
+    "lat": 37.8199,
+    "lng": -122.4783
+  }
+}

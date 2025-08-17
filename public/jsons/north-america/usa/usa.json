@@ -1,0 +1,7 @@
+{
+  "name": "United States",
+  "type": "country",
+  "description": "The United States offers diverse landscapes and iconic landmarks from coast to coast.",
+  "subLocations": ["california", "new-york", "florida"],
+  "landmarks": ["statue-of-liberty", "mount-rushmore"]
+}

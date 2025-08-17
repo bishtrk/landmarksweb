@@ -1,0 +1,80 @@
+{
+  "landmarks": [
+    {
+      "title": "Eiffel Tower",
+      "type": "manmade",
+      "description": "A wrought-iron lattice tower on the Champ de Mars in Paris, built for the 1889 Exposition Universelle.",
+      "about": "The Eiffel Tower is one of the most recognizable structures in the world, symbolizing Paris and French art, culture, and history. It was designed by engineer Gustave Eiffel and has become a global icon of France.",
+      "category": "tower",
+      "unesco_world_heritage": false,
+      "nearest_transport": "Bir-Hakeim Metro Station (Line 6) or Trocadéro Metro Station (Lines 6, 9)",
+      "official_website": "https://www.toureiffel.paris/en",
+      "accessibility": {
+        "wheelchair_accessible": true,
+        "braille_signage": true
+      },
+      "best_time_to_visit": "Early morning or sunset for best lighting and fewer crowds",
+      "tags": ["architecture", "engineering", "iconic", "tower", "iron"],
+      "popularity_score": 10,
+      "parking_info": "Limited street parking available. Paid parking at Quai Branly or Avenue de Suffren.",
+      "style_or_period": "Industrial Architecture (19th century)",
+      "location": {
+        "address": {
+          "street": "Champ de Mars, 5 Avenue Anatole France",
+          "city": "Paris",
+          "region": "Île-de-France",
+          "postal_code": "75007",
+          "country": "France"
+        },
+        "coordinates": {
+          "latitude": 48.8584,
+          "longitude": 2.2945
+        }
+      },
+      "opening_hours": {
+        "monday": "09:30–23:45",
+        "tuesday": "09:30–23:45",
+        "wednesday": "09:30–23:45",
+        "thursday": "09:30–23:45",
+        "friday": "09:30–23:45",
+        "saturday": "09:00–00:45",
+        "sunday": "09:00–00:45",
+        "free_entry_day": "First Sunday of January"
+      },
+      "ticket_price": {
+        "adult": 26.1,
+        "child": 6.6,
+        "currency": "EUR"
+      },
+      "affiliate_links": [
+        {
+          "title": "Official Eiffel Tower Tickets",
+          "link": "https://www.toureiffel.paris/en/tickets"
+        },
+        {
+          "title": "Paris City Pass",
+          "link": "https://www.pariscitypass.com/"
+        }
+      ],
+      "visitor_tips": [
+        "Book tickets online in advance to skip the long queues.",
+        "Visit at sunset for the best skyline views.",
+        "Use the stairs to the second floor for a more budget-friendly option."
+      ],
+      "history": "Designed by Gustave Eiffel and completed in March 1889 for the Exposition Universelle, it was initially criticized by some leading artists and intellectuals but has since become a global icon of France.",
+      "why_visit": "Offers unparalleled panoramic views of Paris, a chance to experience a masterpiece of 19th-century engineering, and the magic of its nightly light show.",
+      "my_experience": "Climbing the tower at dawn and watching the city wake up was unforgettable—quiet platforms, soft morning light, and a personal feeling of accomplishment.",
+      "duration_of_visit": "2–3 hours",
+      "visitor_reviews": [
+        {
+          "title": "Breathtaking Views",
+          "description": "Absolutely stunning panorama of Paris from the top. Worth every euro!"
+        },
+        {
+          "title": "Long Queues but Worth It",
+          "description": "Wait times were long, but the fast-track tickets made it manageable and the experience was fantastic."
+        }
+      ]
+    }
+  ]
+}

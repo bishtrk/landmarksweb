@@ -1,0 +1,7 @@
+{
+  "name": "California",
+  "type": "state",
+  "description": "California is home to stunning natural parks, iconic bridges, and diverse landscapes.",
+  "subLocations": ["san-francisco", "los-angeles"],
+  "landmarks": ["yosemite-national-park", "death-valley"]
+}

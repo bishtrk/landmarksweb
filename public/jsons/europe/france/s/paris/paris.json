@@ -1,0 +1,6 @@
+{
+  "name": "Paris",
+  "type": "city",
+  "description": "The City of Light, known for its iconic landmarks, world-class museums, and romantic atmosphere.",
+  "landmarks": ["eiffel-tower", "louvre-museum", "notre-dame-cathedral"]
+}

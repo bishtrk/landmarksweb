@@ -1,0 +1,7 @@
+{
+  "name": "Europe",
+  "type": "continent",
+  "description": "Europe is a continent rich in history and culture, featuring ancient architecture, medieval castles, and world-renowned landmarks that tell the story of human civilization.",
+  "subLocations": ["france", "italy", "spain", "germany", "united-kingdom"],
+  "landmarks": ["colosseum", "big-ben", "sagrada-familia"]
+}
